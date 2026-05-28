@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<title>Untuk Princes Isnaini Putri Kusuma ✨</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html,body{
+width:100%;
+height:100%;
+overflow:hidden;
+font-family:'Poppins',sans-serif;
+background:#070710;
+}
+
+/* APP */
+
+#app{
+position:fixed;
+top:0;
+left:0;
+width:100vw;
+height:100vh;
+overflow:hidden;
+background:
+radial-gradient(circle at top left,#35105e 0%,transparent 40%),
+radial-gradient(circle at bottom right,#ff4fa3 0%,transparent 35%),
+#070710;
+}
+
+/* PARTICLES */
+
+canvas{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:0;
+}
+
+/* GLOW */
+
+.glow{
+position:absolute;
+width:250px;
+height:250px;
+border-radius:50%;
+filter:blur(90px);
+opacity:.18;
+z-index:0;
+animation:float 6s ease infinite;
+}
+
+.glow1{
+background:#ff4fa3;
+top:-80px;
+left:-80px;
+}
+
+.glow2{
+background:#7c3aed;
+bottom:-100px;
+right:-80px;
+animation-delay:2s;
+}
+
+@keyframes float{
+0%,100%{
+transform:translateY(0px);
+}
+50%{
+transform:translateY(20px);
+}
+}
+
+/* CENTER */
+
+.center{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:100%;
+padding:20px;
+display:flex;
+justify-content:center;
+z-index:2;
+}
+
+/* CARD */
+
+.card{
+width:100%;
+max-width:340px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,.08);
+border-radius:30px;
+padding:24px 18px;
+text-align:center;
+box-shadow:
+0 0 30px rgba(255,79,163,.18),
+inset 0 0 10px rgba(255,255,255,.03);
+animation:fade .8s ease;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* TITLE */
+
+.title{
+font-size:22px;
+font-weight:700;
+margin-bottom:14px;
+background:linear-gradient(90deg,#ff4fa3,#d38bff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+/* DESC */
+
+.desc{
+font-size:14px;
+line-height:1.9;
+color:rgba(255,255,255,.9);
+min-height:85px;
+}
+
+/* PHOTO */
+
+.photo{
+width:150px;
+height:150px;
+border-radius:22px;
+object-fit:cover;
+margin:18px auto;
+display:none;
+border:2px solid rgba(255,255,255,.12);
+box-shadow:0 0 20px rgba(255,79,163,.25);
+animation:zoom .6s ease;
+}
+
+@keyframes zoom{
+from{
+opacity:0;
+transform:scale(.7);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+/* MUSIC */
+
+.music-box{
+margin-top:18px;
+padding:14px;
+border-radius:18px;
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.08);
+}
+
+.music-text{
+font-size:13px;
+margin-bottom:10px;
+color:rgba(255,255,255,.8);
+}
+
+.music-btn{
+border:none;
+padding:11px 22px;
+border-radius:999px;
+background:linear-gradient(135deg,#ff4fa3,#9d4edd);
+color:white;
+font-size:13px;
+font-weight:600;
+cursor:pointer;
+transition:.2s;
+}
+
+.music-btn:active{
+transform:scale(.95);
+}
+
+/* NAV */
+
+.nav{
+margin-top:20px;
+display:flex;
+justify-content:center;
+gap:10px;
+}
+
+.btn{
+border:none;
+padding:12px 24px;
+border-radius:999px;
+font-size:13px;
+font-weight:600;
+cursor:pointer;
+transition:.2s;
+}
+
+.next{
+background:linear-gradient(135deg,#ff4fa3,#9d4edd);
+color:white;
+box-shadow:0 6px 15px rgba(255,79,163,.25);
+}
+
+.prev{
+background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.08);
+color:white;
+display:none;
+}
+
+.btn:active{
+transform:scale(.95);
+}
+
+/* CHOICE */
+
+.choice{
+margin-top:25px;
+display:none;
+justify-content:center;
+align-items:center;
+gap:14px;
+position:relative;
+height:80px;
+}
+
+.yes{
+background:linear-gradient(135deg,#ff4fa3,#9d4edd);
+color:white;
+position:relative;
+z-index:2;
+}
+
+.no{
+background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.1);
+color:white;
+position:relative;
+z-index:2;
+}
+
+/* MOBILE */
+
+@media(max-width:480px){
+
+.card{
+max-width:92%;
+}
+
+.title{
+font-size:20px;
+}
+
+.desc{
+font-size:13px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="app">
+
+<div class="glow glow1"></div>
+<div class="glow glow2"></div>
+
+<canvas id="particles"></canvas>
+
+<audio id="music" loop preload="auto">
+<source src="https://files.catbox.moe/7hjn2g.mp3" type="audio/mp3">
+</audio>
+
+<div class="center">
+
+<div class="card">
+
+<div class="title" id="title">
+Untuk Princes Isnaini Putri Kusuma ✨
+</div>
+
+<div class="desc" id="desc">
+Dalam setiap hembusan angin, ada doa yang selalu kupanjatkan untukmu.
+</div>
+
+<img
+src="https://files.catbox.moe/m7a804.jpg"
+class="photo"
+id="photo">
+
+<!-- MUSIC -->
+
+<div class="music-box">
+
+<div class="music-text">
+🎵 Mau putar lagu?
+</div>
+
+<button class="music-btn" id="musicBtn">
+Putar Lagu
+</button>
+
+</div>
+
+<!-- NAV -->
+
+<div class="nav" id="nav">
+
+<button class="btn prev" id="prevBtn">
+←
+</button>
+
+<button class="btn next" id="nextBtn">
+Selanjutnya →
+</button>
+
+</div>
+
+<!-- CHOICE -->
+
+<div class="choice" id="choice">
+
+<button class="btn yes" id="yesBtn">
+IYA ❤️
+</button>
+
+<button class="btn no" id="noBtn">
+TIDAK 💔
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+/* DATA */
+
+const pages = [
+
+{
+title:"Untuk Princes Isnaini Putri Kusuma ✨",
+desc:"Dalam setiap hembusan angin, ada doa yang selalu kupanjatkan untukmu."
+},
+
+{
+title:"Kamu Itu Berharga 💕",
+desc:"Kadang kamu nggak sadar seberapa spesial dirimu di mata orang lain."
+},
+
+{
+title:"Senyummu Candu 🌸",
+desc:"Lihat senyummu tuh bisa bikin hari buruk jadi terasa indah."
+},
+
+{
+title:"Jangan Minder ✨",
+desc:"Kalau dunia belum sadar betapa cantiknya kamu, biar aku yang ngingetin terus."
+},
+
+{
+title:"Kamu Kuat 💖",
+desc:"Aku tau kamu capek, tapi hebatnya kamu selalu bisa bertahan sejauh ini."
+},
+
+{
+title:"Tau Nggak? 🥺",
+desc:"Ada seseorang yang selalu senang setiap lihat notifikasi dari kamu."
+},
+
+{
+title:"Tetap Jadi Diri Sendiri 🌷",
+desc:"Versi dirimu sekarang aja udah lebih dari cukup buat bikin nyaman."
+},
+
+{
+title:"Kamu Cantik 🌙",
+desc:"Bukan cuma wajahmu yang indah, tapi cara kamu bersikap juga bikin tenang."
+},
+
+{
+title:"Aku Baru Sadar...",
+desc:"Ternyata ada seseorang yang bisa bikin aku senyum cuma karena inget dia 💞"
+},
+
+{
+title:"Satu Hal Lagi ❤️",
+desc:"Kalau nanti dunia jahat sama kamu, sini cerita... aku dengerin."
+}
+
+];
+
+/* ELEMENT */
+
+let current = 0;
+
+const title =
+document.getElementById("title");
+
+const desc =
+document.getElementById("desc");
+
+const photo =
+document.getElementById("photo");
+
+const prevBtn =
+document.getElementById("prevBtn");
+
+const nextBtn =
+document.getElementById("nextBtn");
+
+const nav =
+document.getElementById("nav");
+
+const choice =
+document.getElementById("choice");
+
+/* TYPING EFFECT */
+
+function typeText(element,text,speed=30){
+
+element.innerHTML = "";
+
+let i = 0;
+
+const typing = setInterval(()=>{
+
+element.innerHTML += text.charAt(i);
+
+i++;
+
+if(i >= text.length){
+
+clearInterval(typing);
+
+}
+
+},speed);
+
+}
+
+/* UPDATE */
+
+function updatePage(){
+
+title.innerHTML =
+pages[current].title;
+
+typeText(
+desc,
+pages[current].desc
+);
+
+prevBtn.style.display =
+current === 0 ? "none" : "inline-block";
+
+if(current === pages.length - 1){
+
+photo.style.display = "block";
+
+}else{
+
+photo.style.display = "none";
+
+}
+
+}
+
+updatePage();
+
+/* NEXT */
+
+nextBtn.onclick = () => {
+
+current++;
+
+if(current >= pages.length){
+
+nav.style.display = "none";
+
+choice.style.display = "flex";
+
+title.innerHTML =
+"Aku Punya Pertanyaan ❤️";
+
+typeText(
+desc,
+"Maukah kamu tetap ada di sampingku?"
+);
+
+photo.style.display = "none";
+
+return;
+
+}
+
+updatePage();
+
+};
+
+/* PREV */
+
+prevBtn.onclick = () => {
+
+if(current > 0){
+
+current--;
+
+updatePage();
+
+}
+
+};
+
+/* MUSIC */
+
+const music =
+document.getElementById("music");
+
+const musicBtn =
+document.getElementById("musicBtn");
+
+let playing = false;
+
+musicBtn.onclick = () => {
+
+if(!playing){
+
+music.play();
+
+musicBtn.innerHTML = "Pause Lagu";
+
+}else{
+
+music.pause();
+
+musicBtn.innerHTML = "Putar Lagu";
+
+}
+
+playing = !playing;
+
+};
+
+/* YES BUTTON */
+
+document.getElementById("yesBtn")
+.onclick = () => {
+
+title.innerHTML =
+"❤️ Terima Kasih ❤️";
+
+typeText(
+desc,
+"Kamu membuat hariku lebih indah setiap saat."
+);
+
+choice.style.display = "none";
+
+};
+
+/* NO BUTTON */
+
+const noBtn =
+document.getElementById("noBtn");
+
+let moveCount = 0;
+
+function moveButton(){
+
+const padding = 20;
+
+const maxX =
+window.innerWidth -
+noBtn.offsetWidth -
+padding;
+
+const maxY =
+window.innerHeight -
+noBtn.offsetHeight -
+padding;
+
+const randomX =
+Math.floor(
+Math.random() * maxX
+);
+
+const randomY =
+Math.floor(
+Math.random() * maxY
+);
+
+noBtn.style.position = "fixed";
+
+noBtn.style.left =
+randomX + "px";
+
+noBtn.style.top =
+randomY + "px";
+
+}
+
+/* MOBILE */
+
+noBtn.addEventListener(
+"touchstart",
+(e)=>{
+
+if(moveCount < 10){
+
+e.preventDefault();
+
+moveButton();
+
+moveCount++;
+
+}else{
+
+noBtn.innerHTML =
+"Yaudah 😭";
+
+}
+
+},
+{ passive:false }
+);
+
+/* PC */
+
+noBtn.addEventListener(
+"mouseenter",
+()=>{
+
+if(moveCount < 10){
+
+moveButton();
+
+moveCount++;
+
+}else{
+
+noBtn.innerHTML =
+"Yaudah 😭";
+
+}
+
+}
+);
+
+/* CLICK */
+
+noBtn.addEventListener(
+"click",
+(e)=>{
+
+if(moveCount < 10){
+
+e.preventDefault();
+
+moveButton();
+
+moveCount++;
+
+}else{
+
+alert(
+"Yah ketangkep juga 😭"
+);
+
+}
+
+});
+
+/* PARTICLES */
+
+const canvas =
+document.getElementById("particles");
+
+const ctx =
+canvas.getContext("2d");
+
+function resize(){
+
+canvas.width =
+window.innerWidth;
+
+canvas.height =
+window.innerHeight;
+
+}
+
+resize();
+
+window.addEventListener(
+"resize",
+resize
+);
+
+const particles = [];
+
+for(let i=0;i<80;i++){
+
+particles.push({
+
+x:Math.random()*window.innerWidth,
+y:Math.random()*window.innerHeight,
+size:Math.random()*2+1,
+speed:Math.random()*0.7+0.2
+
+});
+
+}
+
+function animate(){
+
+ctx.clearRect(
+0,
+0,
+canvas.width,
+canvas.height
+);
+
+particles.forEach(p=>{
+
+p.y -= p.speed;
+
+if(p.y < 0){
+
+p.y = canvas.height;
+
+p.x =
+Math.random()*canvas.width;
+
+}
+
+ctx.beginPath();
+
+ctx.arc(
+p.x,
+p.y,
+p.size,
+0,
+Math.PI*2
+);
+
+ctx.fillStyle =
+"rgba(255,255,255,.7)";
+
+ctx.fill();
+
+});
+
+requestAnimationFrame(
+animate
+);
+
+}
+
+animate();
+
+</script>
+
+</body>
+</html>
